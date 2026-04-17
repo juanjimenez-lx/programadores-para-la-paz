@@ -1,0 +1,19 @@
+
+Pregunta 5 
+Escribe un algoritmo de mínimo 6 pasos para explicar:
+
+Cómo compartir información confiable en internet.
+
+1.verifica la fuente
+
+2.lee más allá del titular
+
+3.verificar la fecha
+
+4.confirmar con otras fuentes
+
+5.buscar evidencias 
+
+5.compartir o descartar
+
+

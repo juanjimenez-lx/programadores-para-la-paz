@@ -1,0 +1,10 @@
+Usar la terminal es una habilidad esencial para cualquier desarrollador,
+ya que permite navegar y organizar los archivos de un proyecto de forma
+rápida y precisa. A diferencia de los entornos gráficos, la terminal
+ofrece mayor control sobre el sistema, permitiendo crear, mover y eliminar
+archivos con simples comandos. Además, muchas herramientas de desarrollo
+como Git, Node.js o Python se usan directamente desde la terminal.
+Saber usarla también facilita trabajar en servidores remotos donde no
+existe interfaz gráfica. Con la práctica, los comandos se vuelven
+naturales y agilizan el flujo de trabajo diario. Por eso, dominar
+la terminal es una base sólida para crecer como desarrollador.

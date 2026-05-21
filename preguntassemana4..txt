@@ -1,0 +1,17 @@
+Pregunta 1 
+¿Qué es Node.js?
+respuesta: b
+
+Pregunta 2
+¿Qué hace el comando npm init?
+respuesta: b
+
+Pregunta 3
+¿Qué es Express en Node.js?
+
+respuesta:b
+
+Pregunta 4
+¿Qué hace una ruta en una aplicación web?
+respuesta: b
+

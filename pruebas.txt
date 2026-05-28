@@ -1,0 +1,17 @@
+
+al escribir esta ruta http://localhost:3000 en el navegador me aparecia un mensaje "Servidor activo"
+
+
+
+al escribir esta ruta http://localhost:3000/saludo  en el navegador me aparecia un mensaje "hola comunidas"
+
+
+
+al escribir esta ruta  http://localhost:3000/mensaje/juan  en el navegador me aparecia un mensaje "hola juan"
+
+
+solo cuando ejecutaba en comando node server.js y cuando le daba control mas c me aparecia en el navegador
+
+"No se puede acceder a este sitio
+localhost rechazó la conexión.
+

@@ -1,0 +1,17 @@
+Pregunta 1 
+¿Qué es una ruta (route) en Express?
+respuesta B
+
+
+Pregunta 2 
+¿Qué método HTTP se usa normalmente para consultar información?
+respuesta B
+
+
+Pregunta 3
+¿Qué método HTTP se usa normalmente para enviar o registrar información?
+respuesta A
+
+Pregunta 4
+¿Qué significa API?
+respuesta B

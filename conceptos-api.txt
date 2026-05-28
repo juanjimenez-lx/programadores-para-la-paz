@@ -1,0 +1,21 @@
+1. ¿QUÉ HACE ESTA RUTA?
+
+
+Esta ruta utiliza el método HTTP POST para escuchar peticiones en la 
+dirección '/reportes'. Su función principal es recibir los datos que 
+envía un usuario (como texto, imágenes o coordenadas), procesarlos a 
+través del objeto 'req.body' y guardarlos en el servidor. Al finalizar, 
+el servidor devuelve una confirmación de que la información fue 
+registrada con éxito
+
+
+2¿PARA QUÉ SIRVE EN UNA APLICACIÓN COMUNITARIA?
+
+En el contexto de una comunidad, esta ruta es la herramienta clave 
+para organizar la participación ciudadana. Sirve para:
+
+* Reportar incidentes en tiempo real (baches, luminarias apagadas o fugas).
+* Enviar alertas vecinales inmediatas ante situaciones de emergencia.
+* Registrar solicitudes de ayuda o propuestas de mejora para el barrio.
+* Centralizar las quejas de los vecinos en una base de datos ordenada 
+  en lugar de perderlas en grupos de chat desorganizados.
